@@ -1,0 +1,9 @@
+com\guru99\tests\loginPage.class
+com\guru99\pages\HomePage.class
+com\guru99\tests\HomePageTest.class
+com\guru99\pages\EditCustomerPage.class
+com\guru99\pages\DeleteCustomerPage.class
+com\guru99\pages\NewCustomerPage.class
+com\guru99\utils\ScreenshoUtils.class
+com\guru99\base\BaseTest.class
+com\guru99\pages\LoginPage.class
